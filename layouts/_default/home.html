@@ -46,9 +46,9 @@
           </a>
         </li>
         {{ end }}
-        {{ with .OutputFormats.Get "rss" }}
+        {{ with (site.GetPage "/reflections").OutputFormats.Get "rss" }}
         <li>
-          <a href="{{ .RelPermalink }}" type="{{ .MediaType.Type }}" aria-label="RSS feed" class="icon-link inline-flex p-2 text-lg text-muted no-underline! hover:text-accent">
+          <a href="{{ .RelPermalink }}" type="{{ .MediaType.Type }}" aria-label="Reflections RSS feed" class="icon-link inline-flex p-2 text-lg text-muted no-underline! hover:text-accent">
             {{ partial "icon.html" (dict "name" "rss") }}
           </a>
         </li>
