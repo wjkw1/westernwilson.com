@@ -14,7 +14,9 @@
       var btn = document.createElement("button");
       btn.type = "button";
       btn.textContent = "Copy";
-      btn.className = "absolute top-2 right-2 cursor-pointer rounded border border-line bg-surface px-2 py-0.5 text-xs text-muted hover:text-accent";
+      // Uneven padding on purpose: the font sits low and "Copy" has descenders,
+      // so equal padding leaves the word looking low in the button.
+      btn.className = "absolute top-2 right-2 cursor-pointer rounded border border-line bg-surface px-2 pt-px pb-[3.5px] text-xs text-muted hover:text-accent";
       btn.addEventListener("click", function () {
         var code = pre.querySelector("code") || pre;
         navigator.clipboard.writeText(code.textContent.replace(/\n$/, "")).then(function () {
