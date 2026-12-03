@@ -81,4 +81,5 @@
   </nav>
   {{ end }}
 </article>
+{{ if strings.Contains .Content "<pre" }}{{ partial "copy-code.html" . }}{{ end }}
 {{ end }}
