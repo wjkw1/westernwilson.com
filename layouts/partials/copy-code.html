@@ -1,0 +1,29 @@
+{{- /* Buttons are added by script so they only appear where copying can work. */ -}}
+<p id="copy-status" class="sr-only" aria-live="polite"></p>
+<script>
+  (function () {
+    if (!navigator.clipboard) return;
+    var status = document.getElementById("copy-status");
+    document.querySelectorAll(".prose pre").forEach(function (pre) {
+      var wrap = document.createElement("div");
+      wrap.className = "relative";
+      pre.parentNode.insertBefore(wrap, pre);
+      wrap.appendChild(pre);
+      pre.classList.add("pr-16");
+
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = "Copy";
+      btn.className = "absolute top-2 right-2 cursor-pointer rounded border border-line bg-surface px-2 py-0.5 text-xs text-muted hover:text-accent";
+      btn.addEventListener("click", function () {
+        var code = pre.querySelector("code") || pre;
+        navigator.clipboard.writeText(code.textContent.replace(/\n$/, "")).then(function () {
+          btn.textContent = "Copied";
+          status.textContent = "Code copied to clipboard";
+          setTimeout(function () { btn.textContent = "Copy"; status.textContent = ""; }, 2000);
+        });
+      });
+      wrap.appendChild(btn);
+    });
+  })();
+</script>
