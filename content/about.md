@@ -25,7 +25,7 @@ In between, I travelled through [Europe and the Balkans](/reflections/travelling
 
 ## Outside work
 
-I read a lot and keep [notes on the books](/books/). I'm building a 2D exploration golf game in [Godot](https://godotengine.org), I've been [teaching myself to make beats](/reflections/2025-06-29-music-day-1/), and I organise my life in AnyType with a [PARA template](/reflections/2025-07-12-anytype-with-para/) that was accepted into AnyType's community gallery.
+I read a lot and keep [notes on the books](/books/). I'm building a 2D exploration golf game in [Godot](https://godotengine.org), I've been [teaching myself to make beats](/reflections/music-day-1/), and I organise my life in AnyType with a [PARA template](/reflections/anytype-with-para/) that was accepted into AnyType's community gallery.
 
 Growing up in NZ I played a lot of sport: football, touch rugby and golf, racquet sports like squash and tennis, running and swimming, and pub games like pool and darts too! Once I moved to Wellington, most of my time went into 5-a-side indoor football. I really miss it, so I'll pick it up again soon!
 

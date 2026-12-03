@@ -1,5 +1,8 @@
 ---
 title: Talking Tech, to Non-Tech
+slug: "tech-to-non-tech"
+aliases:
+  - "/reflections/2020-08-17-tech-to-non-tech/"
 description: "The analogies I lean on to explain software to non-technical people, from bank tellers to restaurant menus, and why they work."
 date: 2020-08-17
 lastmod: 2026-03-18

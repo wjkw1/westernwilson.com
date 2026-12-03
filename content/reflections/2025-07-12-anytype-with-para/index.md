@@ -1,5 +1,8 @@
 ---
 title: "AnyType setup with PARA"
+slug: "anytype-with-para"
+aliases:
+  - "/reflections/2025-07-12-anytype-with-para/"
 description: "How I organise my notes in AnyType using Tiago Forte's PARA method, with the template I submitted to the AnyType community gallery."
 date: 2025-07-12
 lastmod: 2026-03-17
