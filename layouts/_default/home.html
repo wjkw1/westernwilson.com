@@ -24,7 +24,8 @@
     {{- end }}
     <h1 class="font-display text-4xl font-semibold leading-tight m-0 sm:self-end">{{ $title | safeHTML }}</h1>
     {{ with .Site.Params.identity }}{{ $flag := .flag }}
-    <p class="hero-rise col-span-2 sm:col-span-1 sm:col-start-2 sm:self-start text-heading text-xl font-medium text-balance mt-4 sm:mt-3 mb-0" style="--i:0">
+    {{- /* Not animated: role, employer and location are what a skimming recruiter needs, so they are there on first paint. */}}
+    <p class="col-span-2 sm:col-span-1 sm:col-start-2 sm:self-start text-heading text-xl font-medium text-balance mt-4 sm:mt-3 mb-0">
       {{ .role }}{{ with .employer }} at <a href="{{ .url }}" rel="noopener" class="link-sweep whitespace-nowrap text-heading">{{ .name }}</a>{{ end }}
       {{- with .location }} <span class="whitespace-nowrap">in {{ . }}{{ with $flag }} <span aria-hidden="true">{{ . }}</span>{{ end }}</span>{{ end }}
     </p>
@@ -36,7 +37,7 @@
         {{ . }}
       </div>
       {{ end }}
-      <ul class="hero-rise flex flex-wrap items-center gap-1 list-none -ml-2 p-0 mt-5 mb-0" style="--i:1">
+      <ul class="hero-rise flex flex-wrap items-center gap-1 list-none -ml-2 p-0 mt-5 mb-0" style="--i:0">
         {{ $email := "" }}
         {{ range sort .Site.Params.social "weight" }}
         {{ if hasPrefix .url "mailto:" }}{{ $email = . }}{{ continue }}{{ end }}
@@ -63,7 +64,7 @@
         {{ end }}
       </ul>
       {{ with site.GetPage "/now" }}{{ $now := . }}{{ with .Params.status }}
-      <p class="hero-rise group/now text-sm text-muted mt-4 mb-0" style="--i:2">
+      <p class="hero-rise group/now text-sm text-muted mt-4 mb-0" style="--i:1">
         {{- /* The dot pulses twice once the hero has drawn in (before), and keeps pulsing while the link is hovered or focused (after), so leaving the link never replays the load pulse. */}}
         <span aria-hidden="true" class="relative mr-1.5 inline-block size-2 rounded-full bg-accent align-[0.05em] ring-3 ring-accent/20 before:absolute before:inset-0 before:rounded-full before:bg-accent before:opacity-0 after:absolute after:inset-0 after:rounded-full after:bg-accent after:opacity-0 motion-safe:before:animate-now-pulse motion-safe:before:[animation-delay:1.6s] motion-safe:before:[animation-iteration-count:2] motion-safe:group-has-[a:hover]/now:after:animate-now-pulse motion-safe:group-has-[a:focus-visible]/now:after:animate-now-pulse motion-safe:group-has-[a:hover]/now:after:[animation-iteration-count:infinite] motion-safe:group-has-[a:focus-visible]/now:after:[animation-iteration-count:infinite]"></span>
         <span class="text-xs font-semibold uppercase tracking-widest text-accent">Now</span>
@@ -145,10 +146,13 @@
       entries.forEach(function (e) {
         if (!e.isIntersecting) return;
         reveal.unobserve(e.target);
+        if (e.boundingClientRect.bottom < 0) { e.target.dataset.reveal = "done"; return; }
         e.target.style.animationDelay = n++ * 70 + "ms";
         e.target.dataset.reveal = "in";
       });
-    }, { rootMargin: "0px 0px -10% 0px" });
+    // The root reaches far above the viewport so a row a fast flick carries
+    // straight past still reports in. It's shown as-is, not left blank above.
+    }, { rootMargin: "100000px 0px 0px 0px" });
     document.querySelectorAll(".reveal, .\\*\\:reveal > *").forEach(function (el) {
       el.dataset.reveal = "pending";
       el.addEventListener("animationend", function (e) {
