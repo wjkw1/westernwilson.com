@@ -10,9 +10,9 @@ tags: ["ai", "devops", "conference"]
 
 Dexter Horthy was the best speaker of the day, and Dylan Ratcliffe won me over after I initially disagreed with his premise. His line "easier to reject the recipe than the meal" is the same lesson I learnt the hard way at the [bunq hackathon](/reflections/bunq-hackathon-7): i.e review the plan before anything gets built. Roy Belio's red teaming lab made me glad I'd already [locked down egress on my coding agent](/reflections/containerising-my-coding-agent), and gave me a list of things I still haven't done (DNS, canary tokens, read-only config). Another thing is that plenty of the live demos broke, which shows non-determinism in action.
 
-Next year's conference is in London, and I'm hoping to go! Reach out if you're going too.
+Next year's conference is in London, and I'm hoping to go! [Reach out](mailto:kiaora@westernwilson.com?subject=AGNTCon%20London) if you're going too.
 
-The rest of this post is my notes from each talk, lightly tidied up.
+The rest of this post is my notes from each talk, lightly tidied up. They're my paraphrases rather than transcripts, so any mistakes are mine.
 
 ## Catch Them Early
 

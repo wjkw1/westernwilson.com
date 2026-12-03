@@ -24,9 +24,9 @@ On the Axon side, I'm keeping an eye on:
 - **Deployment**: the industry lacks a good deployment model for Axon, especially for newcomers, so Axoniq are learning to build a Kubernetes operator and might build a community around it.
 - **Axon Server**: backup & restore and disaster recovery work is coming.
 
-After chatting with Mathias, I heard about DDD Europe in Amsterdam in June 2027. Reach out if you're going too!
+After chatting with Mathias, I heard about DDD Europe in Amsterdam in June 2027. [Reach out](mailto:kiaora@westernwilson.com?subject=DDD%20Europe%202027) if you're going too!
 
-The rest of this post is my notes from each talk, tidied up a bit.
+The rest of this post is my notes from each talk, tidied up a bit. They're my paraphrases rather than transcripts, so any mistakes are mine.
 
 ## Welcome to Axoniq Conference 2026
 
