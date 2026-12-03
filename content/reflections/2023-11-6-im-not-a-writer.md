@@ -1,5 +1,8 @@
 ---
 title: "Unleashing the Writer Within: How ChatGPT Transformed My Writing"
+slug: "im-not-a-writer"
+aliases:
+  - "/reflections/2023-11-6-im-not-a-writer/"
 description: "How I used ChatGPT in 2023 to flesh out sections, simplify overloaded sentences and get unstuck when writing, plus a few privacy caveats."
 date: 2023-11-06
 lastmod: 2026-04-03

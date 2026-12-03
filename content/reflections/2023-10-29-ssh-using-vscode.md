@@ -1,5 +1,8 @@
 ---
 title: "Supercharge Your SSH with VS Code"
+slug: "ssh-using-vscode"
+aliases:
+  - "/reflections/2023-10-29-ssh-using-vscode/"
 description: "Using VS Code as your main SSH tool, so you get your full editor when working on remote servers, with a pointer to the official tutorial."
 date: 2023-10-29
 tags: ["devtools", "guide"]
