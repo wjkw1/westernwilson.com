@@ -7,7 +7,7 @@
 
   {{ range .Pages.GroupByDate "2006" }}
   <section aria-labelledby="year-{{ .Key }}" class="mt-10 first-of-type:mt-0">
-    <h2 id="year-{{ .Key }}" class="font-display text-lg font-semibold tracking-widest text-muted m-0 pb-1 border-b border-line">{{ .Key }} <span class="font-normal" aria-hidden="true">({{ len .Pages }})</span><span class="sr-only">, {{ len .Pages }} {{ cond (eq (len .Pages) 1) "post" "posts" }}</span></h2>
+    <h2 id="year-{{ .Key }}" class="font-display text-lg font-semibold tracking-widest text-muted m-0 pb-1 border-b border-line">{{ .Key }} <span class="font-normal tracking-normal">({{ len .Pages }} {{ cond (eq (len .Pages) 1) "post" "posts" }})</span></h2>
     <ul class="list-none m-0 p-0">
       {{ range .Pages }}
       {{ partial "post-list-item.html" (dict "page" . "excerpt" true) }}
