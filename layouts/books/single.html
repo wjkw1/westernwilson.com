@@ -51,5 +51,16 @@
   <div class="prose">
     {{ .Content }}
   </div>
+
+  {{- /* In reading order, so Previous is the book read before this one. */}}
+  {{ $books := sort (where site.RegularPages "Section" "books") "Params.dateRead" }}
+  {{ $prev := "" }}{{ $next := "" }}
+  {{ range $i, $book := $books }}
+    {{ if eq $book $ }}
+      {{ if gt $i 0 }}{{ $prev = index $books (sub $i 1) }}{{ end }}
+      {{ if lt (add $i 1) (len $books) }}{{ $next = index $books (add $i 1) }}{{ end }}
+    {{ end }}
+  {{ end }}
+  {{ partial "prev-next.html" (dict "prev" $prev "next" $next "label" "books") }}
 </article>
 {{ end }}

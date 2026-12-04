@@ -1,0 +1,21 @@
+{{- /* Previous/next links at the foot of a page. Takes "prev" and "next" pages (either may be empty) and "label" naming what they are, e.g. "posts". */ -}}
+{{- if or .prev .next }}
+<nav aria-label="Previous and next {{ .label }}" class="flex justify-between gap-3 pt-6 pb-6 border-t border-line">
+  <div class="flex-1">
+    {{ with .prev }}
+    <a href="{{ .RelPermalink }}" class="group flex flex-col no-underline! text-muted">
+      <span class="text-xs uppercase tracking-wide mb-1 text-muted">Previous</span>
+      <span class="text-sm group-hover:underline">{{ .Title }}</span>
+    </a>
+    {{ end }}
+  </div>
+  <div class="flex-1 text-right">
+    {{ with .next }}
+    <a href="{{ .RelPermalink }}" class="group flex flex-col items-end no-underline! text-muted">
+      <span class="text-xs uppercase tracking-wide mb-1 text-muted">Next</span>
+      <span class="text-sm group-hover:underline">{{ .Title }}</span>
+    </a>
+    {{ end }}
+  </div>
+</nav>
+{{- end }}
