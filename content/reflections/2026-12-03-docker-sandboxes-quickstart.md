@@ -99,7 +99,7 @@ Sandboxes are named `<agent>-<folder>` unless you pass `--name`. Stopping keeps 
 
 ## Compared to my dev container
 
-In my last post I found a [gap in the firewall](/reflections/containerising-my-coding-agent/#gap-in-the-firewall): GitHub's IP ranges also cover `*.github.io`, so an IP allowlist let the agent reach any GitHub Pages site. My first suggested fix was to filter on hostname instead of IP, which is what `sbx` does. It's not airtight, `sbx policy --help` admits a denied host sharing an IP with an allowed one can still be reached, but it's better.
+In my last post I found a [gap in the firewall](/reflections/containerising-my-coding-agent/#gap-in-the-firewall): GitHub's IP ranges also cover `*.github.io`, so an IP allowlist let the agent reach any GitHub Pages site. My first suggested fix was to filter on hostname instead of IP, which is what `sbx` does. It's not perfect, `sbx policy --help` admits a denied host sharing an IP with an allowed one can still be reached, but it's better.
 
 I'm not deleting my `.devcontainer/` yet. But for spinning up an agent on a repo with fewer guardrails, this is a lot less to maintain.
 
