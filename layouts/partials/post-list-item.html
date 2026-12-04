@@ -10,10 +10,10 @@
     </a>
   </div>
   {{ if ne .Kind "term" }}
-  <p class="flex items-baseline gap-x-2 mt-1 mb-0 text-sm text-muted whitespace-nowrap sm:col-start-2 sm:row-start-1 sm:row-span-3 sm:flex-col sm:items-end sm:gap-1 sm:mt-0">
+  <p class="flex items-baseline gap-x-2 mt-1 mb-0 font-display text-xs uppercase tracking-wider tabular-nums text-muted whitespace-nowrap sm:col-start-2 sm:row-start-1 sm:row-span-3 sm:flex-col sm:items-end sm:gap-1 sm:mt-0">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time>
     <span aria-hidden="true" class="sm:hidden">·</span>
-    <span class="text-xs">{{ .ReadingTime }} min read</span>
+    <span>{{ .ReadingTime }} min read</span>
   </p>
   {{ end }}
   {{ if $excerpt }}{{ with .Description }}
