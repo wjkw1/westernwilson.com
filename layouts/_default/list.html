@@ -5,10 +5,15 @@
   <p class="text-muted text-sm mb-8 leading-relaxed inline-links">{{ . | markdownify }}</p>
   {{ end }}
 
-  <ul class="list-none m-0 p-0">
-    {{ range .Pages }}
-    {{ partial "post-list-item.html" . }}
-    {{ end }}
-  </ul>
+  {{ range .Pages.GroupByDate "2006" }}
+  <section aria-labelledby="year-{{ .Key }}" class="mt-10 first-of-type:mt-0">
+    <h2 id="year-{{ .Key }}" class="flex justify-between items-baseline gap-4 font-display text-lg font-semibold tracking-widest text-muted m-0 pb-1 border-b border-line">{{ .Key }} <span class="text-xs font-normal uppercase tracking-wider tabular-nums">{{ len .Pages }} {{ cond (eq (len .Pages) 1) "post" "posts" }}</span></h2>
+    <ul class="list-none m-0 p-0">
+      {{ range .Pages }}
+      {{ partial "post-list-item.html" (dict "page" . "excerpt" true) }}
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
 </div>
 {{ end }}
