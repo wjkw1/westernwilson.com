@@ -44,8 +44,12 @@ Replace the model with whatever one was used.
 **Layout hierarchy** — [`layouts/_default/baseof.html`](layouts/_default/baseof.html) is the shell (header/main/footer partials). Section templates in `layouts/_default/` and `layouts/books/` override the `main` block. Books have a richer single template (cover, rating, Goodreads link) defined in [`layouts/books/single.html`](layouts/books/single.html). Every page gets a generated 1200×630 social preview image (title, date or author, book cover) from [`partials/social-card.html`](layouts/partials/social-card.html), wired into Open Graph and JSON-LD in `head.html`.
 
 **Content sections:**
-- `content/reflections/` — single Markdown files; archetype at [`archetypes/reflections.md`](archetypes/reflections.md)
+- `content/reflections/` — single Markdown files, or page bundles when a post has images or diagrams; archetype at [`archetypes/reflections.md`](archetypes/reflections.md)
 - `content/books/` — page bundles (`my-book/index.md` + `cover.jpg`); archetype at [`archetypes/books.md`](archetypes/books.md) with front matter for `bookAuthor`, `rating`, `goodreadsUrl`, `dateRead`
 - `content/now/`, `content/techstack/`, `content/about.md` — standalone pages
 
 **Site config** — [`hugo.yaml`](hugo.yaml) holds the author name, social links, nav menu, and params (`tagsExplainerPath`, `avatar`, `logo`). The avatar and logo live in `assets/images/` and are resized to WebP by [`partials/img.html`](layouts/partials/img.html); icons are inline SVGs from `assets/icons/` via [`partials/icon.html`](layouts/partials/icon.html). Changing the color scheme means editing the CSS custom properties, not config.
+
+## Writing conventions
+
+- Reflection titles use sentence case: capitalise the first word and proper nouns only, e.g. "Trying Claude Code in Docker sandboxes", "Containerising my coding agent". Capitalise anything else only when it really needs highlighting. Book titles keep the book's own capitalisation.

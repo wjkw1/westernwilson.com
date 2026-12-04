@@ -1,5 +1,5 @@
 ---
-title: "Unleashing the Writer Within: How ChatGPT Transformed My Writing"
+title: "Unleashing the writer within: how ChatGPT transformed my writing"
 slug: "im-not-a-writer"
 aliases:
   - "/reflections/2023-11-6-im-not-a-writer/"
