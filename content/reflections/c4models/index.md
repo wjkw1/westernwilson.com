@@ -1,5 +1,5 @@
 ---
-title: "C4 Models for software system diagrams"
+title: "C4 models for software system diagrams"
 description: "An introduction to the C4 model for software architecture diagrams, why the map is not the territory, and examples from a personal project."
 date: 2026-03-20
 tags: ["devops"]

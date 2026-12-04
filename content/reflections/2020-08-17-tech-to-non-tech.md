@@ -1,5 +1,5 @@
 ---
-title: Talking Tech, to Non-Tech
+title: Talking tech, to non-tech
 slug: "tech-to-non-tech"
 aliases:
   - "/reflections/2020-08-17-tech-to-non-tech/"

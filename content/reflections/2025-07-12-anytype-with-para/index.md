@@ -1,17 +1,17 @@
 ---
-title: "AnyType setup with PARA"
+title: "Anytype setup with PARA"
 slug: "anytype-with-para"
 aliases:
   - "/reflections/2025-07-12-anytype-with-para/"
-description: "How I organise my notes in AnyType using Tiago Forte's PARA method, with the template I submitted to the AnyType community gallery."
+description: "How I organise my notes in Anytype using Tiago Forte's PARA method, with the template I submitted to the Anytype community gallery."
 date: 2025-07-12
-lastmod: 2026-03-17
+lastmod: 2026-12-04
 tags: ["guide", "devtools"]
 draft: false
 ---
 
-Find out how I use Tiago Forte's PARA methodology to organise my notes inside AnyType.
-If it's your first time hearing about PARA and AnyType, then lucky you!
+Find out how I use Tiago Forte's PARA methodology to organise my notes inside Anytype.
+If it's your first time hearing about PARA and Anytype, then lucky you!
 
 ## Setting the scene
 
@@ -33,14 +33,14 @@ My requirements:
 9. (optional) Import function or API to script the import
 10. (optional) Collaboration with other note takers
 
-## Introducing AnyType
+## Introducing Anytype
 
-AnyType hits every requirement above and took them further; open-source, offline first, free forever, online peer to peer sync between cross-platform devices, block editing with Markdown text shortcuts, AnyType Gallery to share and use community templates, great security first, imports and exports, graph view, API and basic collaboration features.
+Anytype hits every requirement above and took them further; open-source, offline first, free forever, online peer to peer sync between cross-platform devices, block editing with Markdown text shortcuts, Anytype Gallery to share and use community templates, great security first, imports and exports, graph view, API and basic collaboration features.
 The app is positioning itself as a web3 everything app built on freedom and trust. They're building something special here and since it's inception has consistently improved month on month. It's much more polished than it used to be, it's a joy to work with nowadays.
 I'll explain some of the features below, but honestly the best way to get a feel for it is to download and try it yourself: https://download.anytype.io/
-The main concepts in AnyType to understand are:
+The main concepts in Anytype to understand are:
 
-1. [Objects](https://doc.anytype.io/anytype-docs/getting-started/object-editor) - all things are objects in AnyType
+1. [Objects](https://doc.anytype.io/anytype-docs/getting-started/object-editor) - all things are objects in Anytype
 2. [Types](https://doc.anytype.io/anytype-docs/getting-started/types) - categorise the Objects you create to have a Type
 3. [Properties](https://doc.anytype.io/anytype-docs/getting-started/types/relations) - attach metadata to Types and create relations between them
 4. [Query](https://doc.anytype.io/anytype-docs/getting-started/sets) - List view showing a single Object/Type
@@ -53,11 +53,11 @@ For example, to create a Book tracking system, you could define:
 2. **Author** type with the properties: name & bio
 3. **Quote** type with a property that links to our **Book**
 
-Now, when you create a new Book, you can link it to a new or existing Author and write whatever notes about the book that you want. Then when inspired by a Quote, you can create a Quote and link it to your Book. The note taking is flexible, linkage can happen anywhere organically, and you can write whatever you want from within the Author, Book or Quote types. AnyType allows and in fact encourages these relationships between Types.
+Now, when you create a new Book, you can link it to a new or existing Author and write whatever notes about the book that you want. Then when inspired by a Quote, you can create a Quote and link it to your Book. The note taking is flexible, linkage can happen anywhere organically, and you can write whatever you want from within the Author, Book or Quote types. Anytype allows and in fact encourages these relationships between Types.
 
-{{< figure src="anytype-schema.png" caption="Conceptual example of how Book types could relate to each other in AnyType" >}}
+{{< figure src="anytype-schema.png" caption="Conceptual example of how Book types could relate to each other in Anytype" >}}
 
-{{< figure src="anytype-graph.png" caption="AnyType Graph View of example Book objects" >}}
+{{< figure src="anytype-graph.png" caption="Anytype Graph View of example Book objects" >}}
 
 ## Quickly explaining PARA
 
@@ -69,9 +69,9 @@ If you’re new to [Tiago Forte’s PARA methodology](https://fortelabs.com/blog
 - **A - Archives:** Inactive items you want to keep but don’t need right now.
   As you use this system over time, you’ll develop an intuitive sense for where each note belongs. The key mindset shift for me was letting go of the need to choose the “perfect” category and remembering that it’s easy to move things around later.
 
-## How I use PARA within AnyType
+## How I use PARA within Anytype
 
-Using PARA inside AnyType means you can create custom Types and Properties for each category, linking notes, tasks, and references easily. You can quickly switch between your active Projects, Areas and Resources, while your Archives keep everything tidy but accessible.
+Using PARA inside Anytype means you can create custom Types and Properties for each category, linking notes, tasks, and references easily. You can quickly switch between your active Projects, Areas and Resources, while your Archives keep everything tidy but accessible.
 I created a Template Space that should be available to copy from the AnyGallery thanks to my approved [github submission](https://github.com/anyproto/gallery/issues/171). I'll explain how it works below.
 
 ### Key features
@@ -106,23 +106,23 @@ I created a Template Space that should be available to copy from the AnyGallery 
 - **Creating New Projects, Areas or Resources:** Templates are used by default to add new Projects, Areas, or Resources. Each template ensures the correct PARA Type and properties are set when creating an object from each dashboard.
 - **Change PARA Type:** Updating the PARA Type property on a given collection will move it between Projects, Areas or Resources as needed. This is especially helpful if, for example, a Resource evolves into a Project later on.
 - **Creating New Objects:** Within any specific Project, Area, or Resource, you can add any object—the default is a Page—and it will be created with the appropriate properties. You can link any type, such as Tasks, Bookmarks, Books, Quotes, literally any Type.
-- **Manually Link to PARA:** Use AnyType's "Link to Collection" feature to link any object newly created to a specific Project, Area or Resource yourself. This is particularly useful in Graph view if you like to see clusters of related information.
+- **Manually Link to PARA:** Use Anytype's "Link to Collection" feature to link any object newly created to a specific Project, Area or Resource yourself. This is particularly useful in Graph view if you like to see clusters of related information.
 - **Archive Projects, Areas or Resources:** Archiving is handled with a simple checkbox field on Collections that have relevant PARA Types.
 
-{{< figure src="anytype-graph-2.png" alt="AnyType graph view with the PARA Query Dashboard at the centre, linked to Projects, Areas, Resources and Archived, each with example objects attached" >}}
+{{< figure src="anytype-graph-2.png" alt="Anytype graph view with the PARA Query Dashboard at the centre, linked to Projects, Areas, Resources and Archived, each with example objects attached" >}}
 
 ## Shared Gallery
 
-There’s a wide variety of community-created templates available for AnyType, giving you plenty of options to explore and enhance your workflow.
+There’s a wide variety of community-created templates available for Anytype, giving you plenty of options to explore and enhance your workflow.
 
 It's easy to import and play with them too, simply go to the gallery and import it into a new space. While you can import templates into existing spaces, be mindful that this may introduce extra Types and Properties, potentially cluttering your setup and making cleanup tedious. So my advice is to first verify the new Types and Properties in a new, isolated space before merging them it into your main spaces.
 
 ## Conclusion & Next steps
 
-If you’ve made it this far, congratulations! Hopefully, you’ve picked up something new and feel inspired to try out AnyType or the PARA system for your own daily organisation.
+If you’ve made it this far, congratulations! Hopefully, you’ve picked up something new and feel inspired to try out Anytype or the PARA system for your own daily organisation.
 
-### Bonus note on AnyType's API & MCP server
+### Bonus note on Anytype's API & MCP server
 
-Recently AnyType added an official API and Model Context Protocol (MCP) server. This advancement allows AI agents and assistants to interact with and update your documentation directly. In the [docs here](https://developers.anytype.io/docs/examples/intermediate/mcp/) they highlight [RayCast.ai](https://raycast.com/?via=western-AnyType) for seamless AI Chatbot integration and workflows.
+Recently Anytype added an official API and Model Context Protocol (MCP) server. This advancement allows AI agents and assistants to interact with and update your documentation directly. In the [docs here](https://developers.anytype.io/docs/examples/intermediate/mcp/) they highlight [RayCast.ai](https://raycast.com/?via=western-Anytype) for seamless AI Chatbot integration and workflows.
 
-With these tools, RayCast turns your AnyType knowledge base into an even more powerful resource—ready to answer your questions and automate parts of your note-taking system.
+With these tools, RayCast turns your Anytype knowledge base into an even more powerful resource—ready to answer your questions and automate parts of your note-taking system.

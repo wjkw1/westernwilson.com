@@ -1,5 +1,5 @@
 ---
-title: "How I use Tags"
+title: "How I use tags"
 description: "My personal glossary of the tags on this site: what each one means and when I use it."
 date: 2026-03-17
 lastmod: 2026-11-21

@@ -1,5 +1,5 @@
 ---
-title: "Axoniq Conference 2026"
+title: "Axoniq conference 2026"
 description: "Notes from Axoniq Conference 2026: building software faster with AI while managing the risk, plus lessons on event sourcing in production."
 date: 2026-10-30
 slug: "axoniq-conference-2026"

@@ -1,5 +1,5 @@
 ---
-title: "Supercharge Your SSH with VS Code"
+title: "Supercharge your SSH with VS Code"
 slug: "ssh-using-vscode"
 aliases:
   - "/reflections/2023-10-29-ssh-using-vscode/"
