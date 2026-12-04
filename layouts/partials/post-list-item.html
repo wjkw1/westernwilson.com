@@ -2,23 +2,25 @@
 {{- $page := . }}{{ $excerpt := false }}
 {{- if reflect.IsMap . }}{{ $page = .page }}{{ $excerpt = .excerpt }}{{ end }}
 {{- with $page }}
-<li class="settle py-4 flex items-start justify-between gap-4 border-b border-line last:border-b-0">
+{{- /* On small screens the date sits on one line under the title so the excerpt gets the full width; from sm up it moves to its own right-hand column. */}}
+<li class="settle py-4 grid grid-cols-[minmax(0,1fr)] sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-x-4 border-b border-line last:border-b-0">
   <div class="min-w-0">
     <a href="{{ .RelPermalink }}" class="link-sweep text-heading font-medium">
       {{ .Title }}
     </a>
-    {{ if $excerpt }}{{ with .Description }}
-    <p class="mt-1 mb-0 text-sm text-muted leading-relaxed line-clamp-2">{{ . }}</p>
-    {{ end }}{{ end }}
-    {{ with .GetTerms "tags" }}
-    <div class="mt-2">{{ partial "tags.html" $page }}</div>
-    {{ end }}
   </div>
   {{ if ne .Kind "term" }}
-  <p class="flex flex-col items-end gap-1 shrink-0 m-0 text-sm text-muted whitespace-nowrap">
+  <p class="flex items-baseline gap-x-2 mt-1 mb-0 text-sm text-muted whitespace-nowrap sm:col-start-2 sm:row-start-1 sm:row-span-3 sm:flex-col sm:items-end sm:gap-1 sm:mt-0">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time>
+    <span aria-hidden="true" class="sm:hidden">·</span>
     <span class="text-xs">{{ .ReadingTime }} min read</span>
   </p>
+  {{ end }}
+  {{ if $excerpt }}{{ with .Description }}
+  <p class="mt-1 mb-0 text-sm text-muted leading-relaxed line-clamp-2">{{ . }}</p>
+  {{ end }}{{ end }}
+  {{ with .GetTerms "tags" }}
+  <div class="mt-2">{{ partial "tags.html" $page }}</div>
   {{ end }}
 </li>
 {{- end }}
