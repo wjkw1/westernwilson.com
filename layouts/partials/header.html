@@ -44,6 +44,18 @@
       </nav>
       {{ end }}
 
+      {{ with site.GetPage "/search" }}
+      <a
+        href="{{ .RelPermalink }}"
+        aria-label="Search"
+        title="Search"
+        {{ if eq $.RelPermalink .RelPermalink }}aria-current="page"{{ end }}
+        class="inline-flex items-center justify-center size-10 -m-2.5 text-muted hover:text-accent [&[aria-current]]:text-heading no-underline!"
+      >
+        {{ partial "icon.html" (dict "name" "magnifying-glass" "class" "text-sm") }}
+      </a>
+      {{ end }}
+
       <!-- Theme toggle (always visible) -->
       <button id="theme-toggle" data-pref="system" aria-label="Color scheme: System" title="Color scheme: System" class="inline-flex items-center justify-center size-10 -m-2.5 text-muted hover:text-accent cursor-pointer bg-transparent border-0 p-0 leading-none">
         <svg class="icon theme-icon text-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">

@@ -1,0 +1,34 @@
+{{ define "main" }}
+<div>
+  <h1 class="font-display text-3xl font-semibold leading-tight mt-0 mb-3">{{ .Title }}</h1>
+  {{ with .Description }}
+  <p class="text-muted text-sm mb-8 leading-relaxed">{{ . }}</p>
+  {{ end }}
+
+  <form id="search-form" role="search" action="{{ .RelPermalink }}" method="get">
+    <label for="search-input" class="sr-only">Search the site</label>
+    <input
+      id="search-input"
+      name="q"
+      type="search"
+      autocomplete="off"
+      spellcheck="false"
+      autofocus
+      placeholder="Try “terraform” or “Babel”"
+      class="w-full rounded border border-line bg-surface px-4 py-3 text-base text-heading placeholder:text-muted focus-visible:outline-offset-0 [&::-webkit-search-cancel-button]:appearance-none"
+    />
+  </form>
+
+  <p id="search-status" class="mt-4 mb-0 font-display text-xs uppercase tracking-wider tabular-nums text-muted min-h-4" aria-live="polite"></p>
+  <ul id="search-results" class="list-none m-0 p-0"></ul>
+
+  <noscript>
+    <p class="text-muted text-sm">Search needs JavaScript. You can still browse <a href="/reflections/">every reflection</a> or <a href="/books/">every book</a>.</p>
+  </noscript>
+</div>
+
+{{ $index := (site.Home.OutputFormats.Get "json").RelPermalink }}
+{{ with resources.Get "js/search.js" | js.Build | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" data-index="{{ $index }}" defer></script>
+{{ end }}
+{{ end }}

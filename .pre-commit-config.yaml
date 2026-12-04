@@ -10,6 +10,8 @@ repos:
         args: [--fix=lf]
       - id: check-yaml
       - id: check-json
+        # Hugo templates that render JSON aren't JSON until built.
+        exclude: ^layouts/
       - id: check-merge-conflict
       - id: check-case-conflict
       - id: check-added-large-files

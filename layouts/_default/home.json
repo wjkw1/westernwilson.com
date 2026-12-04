@@ -1,0 +1,16 @@
+{{- $index := slice -}}
+{{- range where site.RegularPages "Layout" "ne" "search" -}}
+  {{- $kind := cond (eq .Section "reflections") "Reflection" (cond (eq .Section "books") "Book" "Page") -}}
+  {{- $entry := dict
+    "title" .Title
+    "url" .RelPermalink
+    "kind" $kind
+    "tags" (delimit (.Params.tags | default slice) " ")
+    "summary" (.Description | plainify | htmlUnescape)
+    "body" (.Plain | htmlUnescape | replaceRE `\s+` " ")
+  -}}
+  {{- with .Params.bookAuthor }}{{ $entry = merge $entry (dict "author" .) }}{{ end -}}
+  {{- if and (ne .Section "") (not .Date.IsZero) }}{{ $entry = merge $entry (dict "date" (.Date.Format "2006-01-02") "dateLabel" (.Date.Format "Jan 2006")) }}{{ end -}}
+  {{- $index = $index | append $entry -}}
+{{- end -}}
+{{- $index | jsonify -}}
