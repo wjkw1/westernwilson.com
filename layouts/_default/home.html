@@ -82,7 +82,7 @@
   <section aria-labelledby="home-reflections" class="group/views">
     <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 mb-4">
       <h2 id="home-reflections" class="font-display text-lg font-semibold uppercase tracking-widest m-0">
-        reflections
+        <a href="{{ "/reflections/" | relURL }}" class="text-inherit hover:text-accent hover:no-underline motion-safe:transition-colors">reflections</a>
       </h2>
       {{ if $featured }}
       <fieldset class="m-0 min-w-0 border-0 p-0">
@@ -119,7 +119,7 @@
   {{ $books := sort (where .Site.RegularPages "Section" "books") "Params.dateRead" "desc" }} {{ if $books }}
   <section>
     <h2 class="reveal font-display text-lg font-semibold uppercase tracking-widest mb-4">
-      books
+      <a href="{{ "/books/" | relURL }}" class="text-inherit hover:text-accent hover:no-underline motion-safe:transition-colors">books</a>
     </h2>
     {{ with .Site.GetPage "books" }} {{ with .Params.description }}
     <p class="reveal text-muted mb-4 leading-relaxed inline-links">{{ . | markdownify }}</p>
