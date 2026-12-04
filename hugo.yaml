@@ -4,6 +4,9 @@ title: Western Wilson
 
 enableRobotsTXT: true
 
+outputs:
+  home: [html, rss, json]
+
 taxonomies:
   tag: tags
 

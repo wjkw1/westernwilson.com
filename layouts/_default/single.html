@@ -6,6 +6,9 @@
     {{ with .Params.subtitle }}
     <p class="text-sm text-muted italic mt-0 mb-3 inline-links">{{ . | markdownify }}</p>
     {{ end }}
+    {{- /* Reading time only helps on reflections; on About, Now and Techstack it reads like a blog post. */}}
+    {{ $showReadingTime := eq .Section "reflections" }}
+    {{ if or (not .Date.IsZero) $showReadingTime }}
     <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted m-0">
       {{ if not .Date.IsZero }}
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
@@ -13,10 +16,13 @@
       <span aria-hidden="true">·</span>
       <span>Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time></span>
       {{ end }}
-      <span aria-hidden="true">·</span>
       {{ end }}
+      {{ if $showReadingTime }}
+      {{ if not .Date.IsZero }}<span aria-hidden="true">·</span>{{ end }}
       <span>{{ .ReadingTime }} min read</span>
+      {{ end }}
     </p>
+    {{ end }}
     {{ with .GetTerms "tags" }}
     <div class="mt-4">{{ partial "tags.html" $ }}</div>
     {{ end }}
@@ -54,25 +60,7 @@
   </aside>
   {{ end }}
 
-  {{ if and .Section (or .PrevInSection .NextInSection) }}
-  <nav aria-label="Previous and next posts" class="flex justify-between gap-3 pt-6 pb-6 border-t border-line">
-    <div class="flex-1">
-      {{ with .PrevInSection }}
-      <a href="{{ .RelPermalink }}" class="group flex flex-col no-underline! text-muted">
-        <span class="text-xs uppercase tracking-wide mb-1 text-muted">Previous</span>
-        <span class="text-sm group-hover:underline">{{ .Title }}</span>
-      </a>
-      {{ end }}
-    </div>
-    <div class="flex-1 text-right">
-      {{ with .NextInSection }}
-      <a href="{{ .RelPermalink }}" class="group flex flex-col items-end no-underline! text-muted">
-        <span class="text-xs uppercase tracking-wide mb-1 text-muted">Next</span>
-        <span class="text-sm group-hover:underline">{{ .Title }}</span>
-      </a>
-      {{ end }}
-    </div>
-  </nav>
-  {{ end }}
+  {{ if .Section }}{{ partial "prev-next.html" (dict "prev" .PrevInSection "next" .NextInSection "label" "posts") }}{{ end }}
 </article>
+{{ if strings.Contains .Content "<pre" }}{{ partial "copy-code.html" . }}{{ end }}
 {{ end }}

@@ -1,5 +1,8 @@
 ---
 title: "I feel silly about how I used to use AI"
+slug: "i-feel-silly-about-how-i-used-to-treat-ai"
+aliases:
+  - "/reflections/2024-10-24-i-feel-silly-about-how-i-used-to-treat-ai/"
 description: "How I went from using AI to generate my writing to using it as a refinement tool, and the madman, architect, carpenter, judge model behind it."
 date: 2024-10-24
 tags: ["ai", "writing"]

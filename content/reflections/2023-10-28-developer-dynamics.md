@@ -1,5 +1,8 @@
 ---
 title: Developer dynamics
+slug: "developer-dynamics"
+aliases:
+  - "/reflections/2023-10-28-developer-dynamics/"
 description: "Four developer archetypes, the detective, cowboy, artist and mad scientist, and how knowing what drives each one helps a team work together."
 date: 2023-10-28
 tags:

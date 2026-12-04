@@ -1,5 +1,8 @@
 ---
 title: "Migration to Webflow & Hugo"
+slug: "migrating-to-webflow"
+aliases:
+  - "/reflections/2025-07-6-migrating-to-webflow/"
 description: "My site's journey from plain HTML through Gatsby and Nuxt to Webflow, why each move happened, and an update on the later move to Hugo."
 date: 2025-07-06
 lastmod: 2026-03-17
