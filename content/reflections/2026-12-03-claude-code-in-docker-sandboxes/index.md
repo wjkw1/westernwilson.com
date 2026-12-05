@@ -2,6 +2,7 @@
 title: "Trying Claude Code in Docker sandboxes"
 description: "Docker Sandboxes (sbx) makes sandboxing a coding agent easy. What you need, the commands from install to a GitHub PR, and closing my old firewall gap."
 date: 2026-12-03
+featured: true
 slug: "claude-code-in-docker-sandboxes"
 tags: ["ai", "devtools", "devops", "guide"]
 ---
