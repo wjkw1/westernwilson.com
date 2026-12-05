@@ -7,7 +7,7 @@ tags: ["ai", "devtools", "devops"]
 ---
 
 > [!NOTE] Update, December 2026
-> I've since tried Docker Sandboxes, which sandboxes Claude Code with much less to maintain and narrows the [firewall gap](#gap-in-the-firewall) below. See [Trying Claude Code in Docker sandboxes](/reflections/claude-code-in-docker-sandboxes/).
+> I've since tried Docker Sandboxes, which sandboxes Claude Code with much less to maintain and mitigates some of the [firewall gaps](#gap-in-the-firewall) below. See [Trying Claude Code in Docker sandboxes](/reflections/claude-code-in-docker-sandboxes/).
 
 I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There's a [Hacker News thread](https://news.ycombinator.com/item?id=46268222) from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it `rm -rf` their home directory 😅. So let's aim to at least avoid that.
 
