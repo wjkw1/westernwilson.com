@@ -611,7 +611,10 @@
 <li>Put canary tokens anywhere that could tell you you&rsquo;ve been compromised.</li>
 </ul>
 <p>Further reading he mentioned: EchoLeak (Microsoft), AWS Strands, MCP Poison (Cursor), the Deadbugz campaign (August 2026), and <em>Crash test dummy</em>, the blog where he first worked through this talk.</p>
-]]></content:encoded></item><item><title>Containerising my coding agent</title><link>https://westernwilson.com/reflections/containerising-my-coding-agent/</link><pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/containerising-my-coding-agent/</guid><description>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There’s a Hacker News thread from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it rm -rf their home directory 😅. So let’s aim to at least avoid that.&#10;Thankfully, I found Dev Containers, which turned into its own rabbit hole but lets us lock down Claude without having to maintain our own docker image.&#10;</description><content:encoded><![CDATA[<p>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There&rsquo;s a <a href="https://news.ycombinator.com/item?id=46268222">Hacker News thread</a> from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it <code>rm -rf</code> their home directory 😅. So let&rsquo;s aim to at least avoid that.</p>
+]]></content:encoded></item><item><title>Containerising my coding agent</title><link>https://westernwilson.com/reflections/containerising-my-coding-agent/</link><pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/containerising-my-coding-agent/</guid><description> Update, December 2026&#10;I’ve since tried Docker Sandboxes, which sandboxes Claude Code with much less to maintain and mitigates some of the firewall gaps below. See Trying Claude Code in Docker sandboxes.&#10;I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There’s a Hacker News thread from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it rm -rf their home directory 😅. So let’s aim to at least avoid that.&#10;</description><content:encoded><![CDATA[<div class="callout callout-note" role="note">
+<p class="callout-title">Update, December 2026</p>
+<p>I&rsquo;ve since tried Docker Sandboxes, which sandboxes Claude Code with much less to maintain and mitigates some of the <a href="https://westernwilson.com/reflections/containerising-my-coding-agent/#gap-in-the-firewall">firewall gaps</a> below. See <a href="https://westernwilson.com/reflections/claude-code-in-docker-sandboxes/">Trying Claude Code in Docker sandboxes</a>.</p>
+</div><p>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There&rsquo;s a <a href="https://news.ycombinator.com/item?id=46268222">Hacker News thread</a> from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it <code>rm -rf</code> their home directory 😅. So let&rsquo;s aim to at least avoid that.</p>
 <p>Thankfully, I found <a href="https://containers.dev">Dev Containers</a>, which turned into its own rabbit hole but lets us lock down Claude without having to maintain our own docker image.</p>
 <p>This reflection post talks through the containerised setup and some issues I faced while setting it up. If you just want the solution, then the implementation is in the <a href="https://github.com/wjkw1/westernwilson.com/tree/main/.devcontainer">.devcontainer/</a> directory of this website&rsquo;s source code.</p>
 <h2 id="feature-or-docker-image" class="group relative scroll-mt-20">
@@ -729,8 +732,8 @@ The code worked, sort of. Extending it would be challenging, and integrating it 
 <p>It reminds me of something an old colleague once told me:</p>
 <blockquote>
 <p>building something is easy, productionising it is the hard bit</p>
-</blockquote>
-<p>In this hackathon, unfortunately, I started off by inverting their advice. I was productionising something before I&rsquo;d built anything.</p>
+
+</blockquote><p>In this hackathon, unfortunately, I started off by inverting their advice. I was productionising something before I&rsquo;d built anything.</p>
 <h2 id="the-pivot" class="group relative scroll-mt-20">
   The pivot
   <a
@@ -814,8 +817,8 @@ The code worked, sort of. Extending it would be challenging, and integrating it 
 <li>On the flip side, I want to share Derek Sivers <a href="https://sive.rs/ai">article here</a> that talks about his commitment to not use AI to generate text.
 <blockquote>
 <p>I have never ever used AI to generate text in place of my “voice”. No emails. No sentences in my articles or books or even comments. Nothing pretending to be me.</p>
-</blockquote>
-</li>
+
+</blockquote></li>
 </ol>
 ]]></content:encoded></item><item><title>Unleashing the writer within: how ChatGPT transformed my writing</title><link>https://westernwilson.com/reflections/im-not-a-writer/</link><pubDate>Mon, 06 Nov 2023 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/im-not-a-writer/</guid><description>I don’t consider myself a writer. Two reasons: I don’t write enough, and my writing doesn’t meet the quality standards of my internal critic. Writing, for me, has at times, been a struggle. Crafting the structure of what I want to write comes naturally to me, but fleshing out the content feels fluffy and sometimes overwhelming.&#10;The Writing Struggle Many of us share the same struggle – the fear that our words fall short, the dread of writer’s block, or the inability to transform ideas into coherent text. But I’ve recently been using a powerful tool to overcome these hurdles: ChatGPT.&#10;</description><content:encoded><![CDATA[<p>I don&rsquo;t consider myself a writer. Two reasons: I don&rsquo;t write enough, and my writing doesn&rsquo;t meet the quality standards of my internal critic. Writing, for me, has at times, been a struggle. Crafting the structure of what I want to write comes naturally to me, but fleshing out the content feels fluffy and sometimes overwhelming.</p>
 <h2 id="the-writing-struggle" class="group relative scroll-mt-20">

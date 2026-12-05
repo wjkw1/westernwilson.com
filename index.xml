@@ -828,8 +828,8 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 </h3>
 <blockquote>
 <p>High performers deployed code thirty times more frequently, and the time required to go from “code committed” to “successfully running in production” was two hundred times faster—high performers had lead times measured in minutes or hours, while low performers had lead times measured in weeks, months, or even quarters.</p>
-</blockquote>
-<h3 id="part-i--the-three-ways" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="part-i--the-three-ways" class="group relative scroll-mt-20">
   Part I — The Three Ways
   <a
     href="https://westernwilson.com/books/the-devops-handbook/#part-i--the-three-ways"
@@ -839,14 +839,14 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 </h3>
 <blockquote>
 <p>Improving daily work is even more important than doing daily work.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Work is not done when Development completes the implementation of a feature—rather, it is only done when our application is running successfully in production, delivering value to the customer.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Dr. Sidney Dekker, who also codified some of the key elements of safety culture, observed another characteristic of complex systems: doing the same thing twice will not predictably or necessarily lead to the same result. It is this characteristic that makes static checklists and best practices, while valuable, insufficient to prevent catastrophes from occurring.</p>
-</blockquote>
-<h3 id="part-iii--the-first-way-flow" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="part-iii--the-first-way-flow" class="group relative scroll-mt-20">
   Part III — The First Way: Flow
   <a
     href="https://westernwilson.com/books/the-devops-handbook/#part-iii--the-first-way-flow"
@@ -856,11 +856,11 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 </h3>
 <blockquote>
 <p>But why does using version control for our environments predict IT and organizational performance better than using version control for our code? Because in almost all cases, there are orders of magnitude more configurable settings in our environment than in our code. Consequently, it is the environment that needs to be in version control the most.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Of course, we know that we need to be deploying more frequently to achieve our desired outcome of smooth and fast flow, not less frequently. To enable this, we need to decouple our production deployments from our feature releases. In practice, the terms deployment and release are often used interchangeably.</p>
-</blockquote>
-<h3 id="part-iv--the-second-way-feedback" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="part-iv--the-second-way-feedback" class="group relative scroll-mt-20">
   Part IV — The Second Way: Feedback
   <a
     href="https://westernwilson.com/books/the-devops-handbook/#part-iv--the-second-way-feedback"
@@ -870,14 +870,14 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 </h3>
 <blockquote>
 <p>As Adrian Cockcroft pointed out, “Monitoring is so important that our monitoring systems need to be more available and scalable than the systems being monitored.”</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Tom Limoncelli, co-author of The Practice of Cloud System Administration: Designing and Operating Large Distributed Systems and a former Site Reliability Engineer at Google, relates the following story on monitoring: “When people ask me for recommendations on what to monitor, I joke that in an ideal world, we would delete all the alerts we currently have in our monitoring system. Then, after each user-visible outage, we’d ask what indicators would have predicted that outage and then add those to our monitoring system, alerting as needed. Repeat. Now we only have alerts that prevent outages, as opposed to being bombarded by alerts after an outage already occurred.”</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>The surprising reality is that in environments with low-trust, command-and-control cultures, the outcomes of these types of change control and testing countermeasures often result in an increased likelihood that problems will occur again, potentially with even worse outcomes.</p>
-</blockquote>
-<h3 id="part-v--the-third-way-continual-learning-and-experimentation" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="part-v--the-third-way-continual-learning-and-experimentation" class="group relative scroll-mt-20">
   Part V — The Third Way: Continual Learning and Experimentation
   <a
     href="https://westernwilson.com/books/the-devops-handbook/#part-v--the-third-way-continual-learning-and-experimentation"
@@ -887,8 +887,11 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 </h3>
 <blockquote>
 <p>During the meeting and the subsequent resolution, we should explicitly disallow the phrases “would have” or “could have,” as they are counterfactual statements that result from our human tendency to create possible alternatives to events that have already occurred. Counterfactual statements, such as “I could have…” or “If I had known about that, I should have…,” frame the problem in terms of the system as imagined instead of in terms of the system that actually exists, which is the context we need to restrict ourselves to.</p>
-</blockquote>
-]]></content:encoded></item><item><title>Containerising my coding agent</title><link>https://westernwilson.com/reflections/containerising-my-coding-agent/</link><pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/containerising-my-coding-agent/</guid><description>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There’s a Hacker News thread from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it rm -rf their home directory 😅. So let’s aim to at least avoid that.&#10;Thankfully, I found Dev Containers, which turned into its own rabbit hole but lets us lock down Claude without having to maintain our own docker image.&#10;</description><content:encoded><![CDATA[<p>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There&rsquo;s a <a href="https://news.ycombinator.com/item?id=46268222">Hacker News thread</a> from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it <code>rm -rf</code> their home directory 😅. So let&rsquo;s aim to at least avoid that.</p>
+
+</blockquote>]]></content:encoded></item><item><title>Containerising my coding agent</title><link>https://westernwilson.com/reflections/containerising-my-coding-agent/</link><pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/containerising-my-coding-agent/</guid><description> Update, December 2026&#10;I’ve since tried Docker Sandboxes, which sandboxes Claude Code with much less to maintain and mitigates some of the firewall gaps below. See Trying Claude Code in Docker sandboxes.&#10;I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There’s a Hacker News thread from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it rm -rf their home directory 😅. So let’s aim to at least avoid that.&#10;</description><content:encoded><![CDATA[<div class="callout callout-note" role="note">
+<p class="callout-title">Update, December 2026</p>
+<p>I&rsquo;ve since tried Docker Sandboxes, which sandboxes Claude Code with much less to maintain and mitigates some of the <a href="https://westernwilson.com/reflections/containerising-my-coding-agent/#gap-in-the-firewall">firewall gaps</a> below. See <a href="https://westernwilson.com/reflections/claude-code-in-docker-sandboxes/">Trying Claude Code in Docker sandboxes</a>.</p>
+</div><p>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There&rsquo;s a <a href="https://news.ycombinator.com/item?id=46268222">Hacker News thread</a> from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it <code>rm -rf</code> their home directory 😅. So let&rsquo;s aim to at least avoid that.</p>
 <p>Thankfully, I found <a href="https://containers.dev">Dev Containers</a>, which turned into its own rabbit hole but lets us lock down Claude without having to maintain our own docker image.</p>
 <p>This reflection post talks through the containerised setup and some issues I faced while setting it up. If you just want the solution, then the implementation is in the <a href="https://github.com/wjkw1/westernwilson.com/tree/main/.devcontainer">.devcontainer/</a> directory of this website&rsquo;s source code.</p>
 <h2 id="feature-or-docker-image" class="group relative scroll-mt-20">
@@ -1011,11 +1014,11 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 </h3>
 <blockquote>
 <p>Clean code honors the deep roots of wisdom beneath our broader culture, or our culture as it once was, or should be, and can be with attentiveness to detail.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>It is a recommended practice in Scrum that re-factoring be part of the concept of “Done.” Neither architecture nor clean code insist on perfection, only on honesty and doing the best we can. To err is human; to forgive, divine. In Scrum, we make everything visible. We air our dirty laundry. We are honest about the state of our code because code is never perfect.</p>
-</blockquote>
-<h3 id="chapter-1-clean-code" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-1-clean-code" class="group relative scroll-mt-20">
   Chapter 1 Clean Code
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-1-clean-code"
@@ -1026,31 +1029,31 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 <p>Yo&hellip; AI? It&rsquo;s not there yet, not sure if it will ever be.</p>
 <blockquote>
 <p>They are hoping that one day we will discover a way to create machines that can do what we want rather than what we say. These machines will have to be able to understand us so well that they can translate vaguely specified needs into perfectly executing programs that precisely meet those needs.</p>
-</blockquote>
-<p>Truth. Though I strive to not allow it to be my truth.</p>
+
+</blockquote><p>Truth. Though I strive to not allow it to be my truth.</p>
 <blockquote>
 <p>We’ve all said we’d go back and clean it up later. Of course, in those days we didn’t know LeBlanc’s law: Later equals never .</p>
-</blockquote>
-<p>I worked somewhere stuck in this same situation, it&rsquo;s so refreshing to know that 1) it wasn&rsquo;t a unique experience to me, and 2) that there are ways around it.</p>
+
+</blockquote><p>I worked somewhere stuck in this same situation, it&rsquo;s so refreshing to know that 1) it wasn&rsquo;t a unique experience to me, and 2) that there are ways around it.</p>
 <blockquote>
 <p>Now the two teams are in a race. The tiger team must build a new system that does everything that the old system does. Not only that, they have to keep up with the changes that are continuously being made to the old system. Management will not replace the old system until the new system can do everything that the old system does. This race can go on for a very long time. I’ve seen it take 10 years. And by the time it’s done, the original members of the tiger team are long gone, and the current members are demanding that the new system be redesigned because it’s such a mess.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>You will not make the deadline by making the mess. Indeed, the mess will slow you down instantly, and will force you to miss the deadline. The only way to make the deadline—the only way to go fast—is to keep the code as clean as possible at all times.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Bjarne Stroustrup, inventor of C + + and author of The C + + Programming Language</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>But don’t make the mistake of thinking that we are somehow “right” in any absolute sense. There are other schools and other masters that have just as much claim to professionalism as we. It would behoove you to learn from them as well.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>We are authors. And one thing about authors is that they have readers. Indeed, authors are responsible for communicating well with their readers. The next time you write a line of code, remember you are an author, writing for readers who will judge your effort.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>It’s not enough to write the code well. The code has to be kept clean over time. We’ve all seen code rot and degrade as time passes. So we must take an active role in preventing this degradation.</p>
-</blockquote>
-<h3 id="chapter-2-meaningful-names" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-2-meaningful-names" class="group relative scroll-mt-20">
   Chapter 2 Meaningful Names
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-2-meaningful-names"
@@ -1060,17 +1063,17 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 </h3>
 <blockquote>
 <p>The name of a variable, function, or class, should answer all the big questions. It should tell you why it exists, what it does, and how it is used. If a name requires a comment, then the name does not reveal its intent.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Classes and objects should have noun or noun phrase names like Customer , WikiPage , Account , and AddressParser . Avoid words like Manager , Processor , Data , or Info in the name of a class. A class name should not be a verb.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Single-letter variable names are only acceptable as loop counters. Everything else deserves better.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>The name AccountVisitor means a great deal to a programmer who is familiar with the VISITOR pattern. What programmer would not know what a JobQueue was? There are lots of very technical things that programmers have to do. Choosing technical names for those things is usually the most appropriate course.</p>
-</blockquote>
-<h3 id="chapter-3-functions" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-3-functions" class="group relative scroll-mt-20">
   Chapter 3 Functions
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-3-functions"
@@ -1082,27 +1085,27 @@ Normally we think of heroics as great, but in DevOps if someone has to be a hero
 <p>Functions that do one thing cannot be reasonably divided into sections.
 &hellip;
 To say this differently, we want to be able to read the program as though it were a set of TO paragraphs, each of which is describing the current level of abstraction and referencing subsequent TO paragraphs at the next level down. To include the setups and teardowns, we include setups, then we include the test page content, and then we include the teardowns.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>The first rule of functions is that they should be small. The second rule of functions is that they should be smaller than that.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Functions should do one thing. They should do it well. They should do it only.
 This feels achievable until you&rsquo;re actually in the middle of writing something and you just want to add one more thing because it&rsquo;s almost related.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>A function with two arguments is harder to understand than a monadic function. For example, writeField( name) is easier to understand than writeField( output-Stream, name). Though the meaning of both is clear, the first glides past the eye, easily depositing its meaning. The second requires a short pause until we learn to ignore the first parameter. And that, of course, eventually results in problems because we should never ignore any part of code. The parts we ignore are where the bugs will hide.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Have No Side Effects Side effects are lies. Your function promises to do one thing, but it also does other hidden things. Sometimes it will make unexpected changes to the variables of its own class.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>In general output arguments should be avoided. If your function must change the state of something, have it change the state of its owning object.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>On the other hand, if you use exceptions instead of returned error codes, then the error processing code can be separated from the happy path code and can be simplified:</p>
-</blockquote>
-<h3 id="chapter-4-comments" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-4-comments" class="group relative scroll-mt-20">
   Chapter 4 Comments
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-4-comments"
@@ -1112,14 +1115,14 @@ This feels achievable until you&rsquo;re actually in the middle of writing somet
 </h3>
 <blockquote>
 <p>So when you find yourself in a position where you need to write a comment, think it through and see whether there isn’t some way to turn the tables and express yourself in code.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Others who see that commented-out code won’t have the courage to delete it. They’ll think it is there for a reason and is too important to delete.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Every time you write a comment, you should grimace and feel the failure of your ability of expression.</p>
-</blockquote>
-<h3 id="chapter-5-formatting" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-5-formatting" class="group relative scroll-mt-20">
   Chapter 5 Formatting
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-5-formatting"
@@ -1129,8 +1132,8 @@ This feels achievable until you&rsquo;re actually in the middle of writing somet
 </h3>
 <blockquote>
 <p>We use horizontal white space to associate things that are strongly related and disassociate things that are more weakly related.</p>
-</blockquote>
-<h3 id="chapter-6-objects-and-data-structures" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-6-objects-and-data-structures" class="group relative scroll-mt-20">
   Chapter 6 Objects and Data Structures
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-6-objects-and-data-structures"
@@ -1140,15 +1143,15 @@ This feels achievable until you&rsquo;re actually in the middle of writing somet
 </h3>
 <blockquote>
 <p>In any complex system there are going to be times when we want to add new data types rather than new functions. For these cases objects and OO are most appropriate. On the other hand, there will also be times when we’ll want to add new functions as opposed to data types. In that case procedural code and data structures will be more appropriate.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>More precisely, the Law of Demeter says that a method f of a class C should only call the methods of these: • C • An object created by f • An object passed as an argument to f • An object held in an instance variable of C The method should not invoke methods on objects that are returned by any of the allowed functions.</p>
-</blockquote>
-<p>I wrote a note here to look more into procedural vs oop methodoloies and programming.</p>
+
+</blockquote><p>I wrote a note here to look more into procedural vs oop methodoloies and programming.</p>
 <blockquote>
 <p>They have functions that do significant things, and they also have either public variables or public accessors and mutators that, for all intents and purposes, make the private variables public, tempting other external functions to use those variables the way a procedural program would use a data structure.</p>
-</blockquote>
-<p>The quasi-encapsulation of beans seems to make some OO purists feel better but usually provides no other benefit.</p>
+
+</blockquote><p>The quasi-encapsulation of beans seems to make some OO purists feel better but usually provides no other benefit.</p>
 <h3 id="chapter-7-use-exceptions-rather-than-return-codes" class="group relative scroll-mt-20">
   Chapter 7 Use Exceptions Rather Than Return Codes
   <a
@@ -1159,14 +1162,14 @@ This feels achievable until you&rsquo;re actually in the middle of writing somet
 </h3>
 <blockquote>
 <p>Use Exceptions Rather Than Return Codes</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Create informative error messages and pass them along with your exceptions. Mention the operation that failed and the type of failure. If you are logging in your application, pass along enough information to be able to log the error in your catch.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>It’s easy to say that the problem with the code above is that it is missing a null check, but in actuality, the problem is that it has too many. If you are tempted to return null from a method, consider throwing an exception or returning a SPECIAL CASE object instead.</p>
-</blockquote>
-<h3 id="chapter-8-boundaries" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-8-boundaries" class="group relative scroll-mt-20">
   Chapter 8 Boundaries
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-8-boundaries"
@@ -1176,8 +1179,8 @@ This feels achievable until you&rsquo;re actually in the middle of writing somet
 </h3>
 <blockquote>
 <p>If you use a boundary interface like Map, keep it inside the class, or close family of classes, where it is used. Avoid returning it from, or accepting it as an argument to, public APIs.</p>
-</blockquote>
-<p>In learning tests we call the third-party API, as we expect to use it in our application. We’re essentially doing controlled experiments that check our understanding of that API. The tests focus on what we want out of the API.</p>
+
+</blockquote><p>In learning tests we call the third-party API, as we expect to use it in our application. We’re essentially doing controlled experiments that check our understanding of that API. The tests focus on what we want out of the API.</p>
 <p>We manage third-party boundaries by having very few places in the code that refer to them. We may wrap them as we did with Map , or we may use an ADAPTER to convert from our perfect interface to the provided interface. Either way our code speaks to us better, promotes internally consistent usage across the boundary, and has fewer maintenance points when the third-party code changes.</p>
 <h3 id="chapter-9-unit-tests" class="group relative scroll-mt-20">
   Chapter 9 Unit Tests
@@ -1195,8 +1198,8 @@ This feels achievable until you&rsquo;re actually in the middle of writing somet
 <blockquote>
 <p>Clean boundaries. Code at the boundaries needs clear separation and tests that define expectations.
 There&rsquo;s a whole class of bugs that only exist because the assumptions on one side of an API boundary were never written down anywhere. Tests are the written-down version.</p>
-</blockquote>
-<h3 id="chapter-10-classes" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-10-classes" class="group relative scroll-mt-20">
   Chapter 10 Classes
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-10-classes"
@@ -1260,11 +1263,11 @@ There&rsquo;s a whole class of bugs that only exist because the assumptions on o
 <p>This chapter was hard to read on my ereader, like it took a bit of time to disect what was happening. But the explanations that walked you through his thinking when refactoring was SO GOOD. There are probably Youtubers who walk through code like this too, giving me a new angle and new lease on thinking about writing good code.</p>
 <blockquote>
 <p>It’s generally a bad idea for base classes to know about their derivatives. To fix this, we should use the ABSTRACT FACTORY 3 pattern and create a DayDateFactory . This factory will create the instances of DayDate that we need and can also answer questions about the implementation, such as the maximum and minimum dates.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>The next abstract method is toDate (lines 838–844). It converts a DayDate to a java.util.Date . Why is this method abstract? If we look at its implementation in SpreadsheetDate (lines 198–207, Listing B-5 , page 382 ), we see that it doesn’t depend on anything in the implementation of that class [G6]. So I pushed it up.</p>
-</blockquote>
-<h3 id="chapter-17-smells-and-heuristics" class="group relative scroll-mt-20">
+
+</blockquote><h3 id="chapter-17-smells-and-heuristics" class="group relative scroll-mt-20">
   Chapter 17 Smells and Heuristics
   <a
     href="https://westernwilson.com/books/clean-code/#chapter-17-smells-and-heuristics"
@@ -1276,24 +1279,24 @@ There&rsquo;s a whole class of bugs that only exist because the assumptions on o
 <p>This is a great example of how to make code more readable by avoiding selector arguments. With selector arguments we break the single responsibility principle, which is bad because it makes the code harder to understand.</p>
 <blockquote>
 <p>There is hardly anything more abominable than a dangling false argument at the end of a function call. What does it mean? What would it change if it were true ? Not only is the purpose of a selector argument difficult to remember, each selector argument combines many functions into one.</p>
-</blockquote>
-<p>I like this, I often get troubled with reading boundaries for <code>++</code> or <code>-=1</code> and sometimes result to trial and error.</p>
+
+</blockquote><p>I like this, I often get troubled with reading boundaries for <code>++</code> or <code>-=1</code> and sometimes result to trial and error.</p>
 <blockquote>
 <p>Notice that level + 1 appears twice. This is a boundary condition that should be encapsulated within a variable named something like nextLevel . int nextLevel = level + 1; if( nextLevel &lt; tags.length) { parts = new Parse( body, tags, nextLevel, offset + endTag); body = null; }</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>More specifically, if A collaborates with B , and B collaborates with C , we don’t want modules that use A to know about C . (For example, we don’t want a.getB(). getC(). doSomething() ;.) This is sometimes called the Law of Demeter. The Pragmatic Programmers call it “Writing Shy Code.” 12 In</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Rather we want our immediate collaborators to offer all the services we need. We should not have to roam through the object graph of the system, hunting for the method we want to call. Rather we should simply be able to say: myCollaborator.doSomething().</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>J2: Don’t Inherit Constants I have seen this several times and it always makes me grimace. A programmer puts some constants in an interface and then gains access to those constants by inheriting that interface.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>T6: Exhaustively Test Near Bugs Bugs tend to congregate. When you find a bug in a function, it is wise to do an exhaustive test of that function. You’ll probably find that the bug was not alone.</p>
-</blockquote>
-<h2 id="appendix-a-concurrency-ii" class="group relative scroll-mt-20">
+
+</blockquote><h2 id="appendix-a-concurrency-ii" class="group relative scroll-mt-20">
   Appendix A Concurrency II
   <a
     href="https://westernwilson.com/books/clean-code/#appendix-a-concurrency-ii"
@@ -1304,11 +1307,11 @@ There&rsquo;s a whole class of bugs that only exist because the assumptions on o
 <p>On evaluating and understanding how complex async programming becomes.</p>
 <blockquote>
 <p>If the code is processor bound, more processing hardware can improve throughput, making our test pass. But there are only so many CPU cycles available, so adding threads to a processor-bound problem will not make it go faster. On the other hand, if the process is I/ O bound, then concurrency can increase efficiency. When one part of the system is waiting for I/ O, another part can use that wait time to process something else,</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>And this is a simple problem. If we cannot demonstrate broken code easily with this problem, how will we ever detect truly complex problems? So what approaches can we take to demonstrate this simple failure? And, more importantly, how can we write tests that will demonstrate failures in more complex code? How will we be able to discover if our code has failures when we do not know where to look?</p>
-</blockquote>
-]]></content:encoded></item><item><title>Tools &amp; Tech</title><link>https://westernwilson.com/techstack/</link><pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/techstack/</guid><description>A snapshot of the tools, languages, and tech I’m currently using or exploring. For what I’m up to right now, see my /now page.&#10;Hardware &amp; software of choice Macbook Pro 16 AnyType for personal notes Claude Flow for pomodoro timing Firefox browser, with vertical tabs and tab groups to get close to Arc Kindle ereader (11th Gen Paperwhite) Technical Stack Cloud &amp; Infrastructure: GCP, AWS (EKS, IAM, RDS), Terraform, Docker, Kubernetes, Helm, PostgreSQL, OpenStack CI/CD: GitLab CI/CD, Atlantis, Argo CD, Doco CD (home lab), GitHub Actions, TeamCity, Octopus Deploy Languages: Python (FastAPI, Flask), Bash, Go (learning), some C# &amp; Java Observability: The LGTM stack (Loki, Grafana, Tempo, Mimir), Prometheus, New Relic, Sumo Logic, Kibana / ELK Practices: REST API Design • Infrastructure as Code • Observability • Security Controls • Agile/Scrum Also worked with:&#10;</description><content:encoded><![CDATA[<p>A snapshot of the tools, languages, and tech I&rsquo;m currently using or exploring. For what I&rsquo;m up to right now, see my <a href="https://westernwilson.com/now/">/now</a> page.</p>
+
+</blockquote>]]></content:encoded></item><item><title>Tools &amp; Tech</title><link>https://westernwilson.com/techstack/</link><pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/techstack/</guid><description>A snapshot of the tools, languages, and tech I’m currently using or exploring. For what I’m up to right now, see my /now page.&#10;Hardware &amp; software of choice Macbook Pro 16 AnyType for personal notes Claude Flow for pomodoro timing Firefox browser, with vertical tabs and tab groups to get close to Arc Kindle ereader (11th Gen Paperwhite) Technical Stack Cloud &amp; Infrastructure: GCP, AWS (EKS, IAM, RDS), Terraform, Docker, Kubernetes, Helm, PostgreSQL, OpenStack CI/CD: GitLab CI/CD, Atlantis, Argo CD, Doco CD (home lab), GitHub Actions, TeamCity, Octopus Deploy Languages: Python (FastAPI, Flask), Bash, Go (learning), some C# &amp; Java Observability: The LGTM stack (Loki, Grafana, Tempo, Mimir), Prometheus, New Relic, Sumo Logic, Kibana / ELK Practices: REST API Design • Infrastructure as Code • Observability • Security Controls • Agile/Scrum Also worked with:&#10;</description><content:encoded><![CDATA[<p>A snapshot of the tools, languages, and tech I&rsquo;m currently using or exploring. For what I&rsquo;m up to right now, see my <a href="https://westernwilson.com/now/">/now</a> page.</p>
 <h2 id="hardware--software-of-choice" class="group relative scroll-mt-20">
   Hardware &amp; software of choice
   <a
@@ -1587,50 +1590,50 @@ There&rsquo;s a whole class of bugs that only exist because the assumptions on o
 <blockquote>
 <p>&lsquo;But in latin, malum means &ldquo;bad&rdquo; and mālum,&rsquo; he wrote the words out for Robin, emphasizing the macron with force, &lsquo;means &ldquo;apple&rdquo;&rsquo;.
 Interesting comparison to the macron in Māori. The main example I remember has to do with shit I think.</p>
-</blockquote>
-<p>Learnt about the word &ldquo;erudite&rdquo;, which means to have or show great knowledge.</p>
+
+</blockquote><p>Learnt about the word &ldquo;erudite&rdquo;, which means to have or show great knowledge.</p>
 <blockquote>
 <p>He learned what the Corns Laws we&rsquo;re and what they had to do with a Frenchman named Napoleon. He learned who the Catholics and Protestants were, and how the (he thought at least) small doctrinal differences between the two were apparently a matter of great and bloody importance.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>New words in English were a game to him, for in understanding the word he always came to understand something about English history or culture itself. He delighted when common words were, unexpectedly, formed from other words he knew. Hussy was a compound word of house and wife. Holiday was a compound of holy and day. Bedlam came, implausibly, from Bethlehem. Goodbye was, incredibly, a shortened version of God be with you.</p>
-</blockquote>
-<p>Chapter 3</p>
+
+</blockquote><p>Chapter 3</p>
 <blockquote>
 <p>So what does that tell you Birdie? If they&rsquo;re going to tell stories about you, use it to your advantage. The English are never going to think I&rsquo;m posh, but if I fit into their fantasy, then they&rsquo;ll at least think I&rsquo;m royalty.&rsquo;
 This was Remy assuming the identity of a royal and behaving in a way that took control of the narrative of how he was perceived. Within the realms of what the English though practicable.</p>
-</blockquote>
-<p>Chapter 6</p>
+
+</blockquote><p>Chapter 6</p>
 <blockquote>
 <p>He felt loose, vulnerable. Too passionate for what should have been and intellectual discussion. &lsquo;We take their languages, their ways of seeing and describing the world. We ought to give them something in return.&rsquo;
 &lsquo;But language,&rsquo; said Professor Lovell, &lsquo;is not like a commercial good, like tea or silks, to be bought and paid for. Language is an infinite resource. And if we learn it, if we use it - who are we stealing from?&rsquo;</p>
-</blockquote>
-<p>Chapter 9</p>
+
+</blockquote><p>Chapter 9</p>
 <blockquote>
 <p>&lsquo;Then the expense is entirely invented?&rsquo; Robin asked. This came about more sharply than he&rsquo;d intended. But her was thinking, then, of the choleric plague that had swept through London; of how Mrs Piper explained the poor simply could not be helped, for silver-work was so terribly costly.
 &lsquo;Oh, yes.&rsquo; Professor Playfair seemed to find this all very funny. &lsquo;We hold the secrets, and we can set whatever terms we like. That&rsquo;s the beauty of being cleverer than everyone else&hellip;&rsquo;
 This makes me think about IT or any other skill based or learned field. We charge a premium not for the difficulty of the task at hand. But for the years of experience spent learning to make the task fast. Some element of time efficiency and not having to burden ourselves with that knowledge too. Even if it might be easy to learn, shrouding it in difficulty makes paying for it easier.
 I want to try my best to learn throughout my whole life. Always tinker and try things out myself. We have the internet in our pockets.</p>
-</blockquote>
-<p>Chapter 10</p>
+
+</blockquote><p>Chapter 10</p>
 <blockquote>
 <p>&lsquo;But China has no reciprocal appetite for British goods. When the Qianglong Emperor received a display of British manufactured items from Lord Macartney, do you know what his response was? Strange and costly objects do not interest me. The Chinese don&rsquo;t need anything we&rsquo;re selling; they can produce everything they want on their own. So silver keeps flowing to China, and there&rsquo;s nothing the British can do about it because they can&rsquo;t alter supply and demand. One day it won&rsquo;t matter how much translation talent we have, because silver reserves will simply not exist to put it to use. The British Empire will crumble as a consequence of its own greed. Meanwhile, silver will accrue in new centres of power - places that have heretofore had their resources stolen and exploited&hellip;&rsquo;
 This conversation was between Robin and his older brother.</p>
-</blockquote>
-<p>Chapter 12</p>
+
+</blockquote><p>Chapter 12</p>
 <blockquote>
 <p>The full impact of so-called silver industrial revolution, a term coined by Peter Gaskell just six years before, was just beginning to be felt across the country. Silver-powered machines of the kind William Blake dubbed &lsquo;dark Satanic Mills&rsquo; were rapidly replacing artisinal labour, but rather than bringing prosperity to all, they had instead created an economic recession, had caused a widening gap between rich and poor that would soon become the stuff of novels by Disraeli and Dickens. Rural agriculture was in decline; men, woman, and children moved en masse to urban centres to work in factories, where they laboured unimaginably long hours and lost limbs and lives in frightful accidents.
 Our civilization has gone through this industrial revolution already. But it begs the question, what would happen if the knowledge work was replaced by agentic systems. Would people in the know have working knowledge to profit from it? Will people retreat from urban centres into the country sides, in an effort to claim back that which makes us human?</p>
-</blockquote>
-<p>Chapter 32</p>
+
+</blockquote><p>Chapter 32</p>
 <blockquote>
 <p>Insane was not enough to cover it, Robin thought. English was insufficient to describe all this. His mind wandered to old Chinese texts, the idioms they employed about dynastic collapse and change. Tiānfāndìfù (天翻地覆). The heavens fell, and the earth collapsed in on itself.</p>
-</blockquote>
-<p>Chapter 33</p>
+
+</blockquote><p>Chapter 33</p>
 <blockquote>
 <p>How did one make peace with one&rsquo;s own death? According to the accounts of Crito, the Phaedo, and the Apology, Socrates went to his death without distress, with such preternatural calm that he refused multiple entreaties to escape.</p>
-</blockquote>
-<p>I copied this quote while on a plane leaving Athens. This was after walking past the prison of Socrates and the university building where he taught.</p>
+
+</blockquote><p>I copied this quote while on a plane leaving Athens. This was after walking past the prison of Socrates and the university building where he taught.</p>
 ]]></content:encoded></item><item><title>The 4am hackathon rewrite</title><link>https://westernwilson.com/reflections/4am-hackathon-rewrite/</link><pubDate>Sun, 03 May 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/4am-hackathon-rewrite/</guid><description>It was around 4am when I scrapped the project. AI had co-built me a FastAPI cathedral, full of libraries I didn’t recognise and an architecture more ambitious than a 24 hour hackathon could achieve. The code worked, sort of. Extending it would be challenging, and integrating it with AWS would take time we didn’t have. So I deleted everything and started again with something simple that we could build and demo quickly.&#10;</description><content:encoded><![CDATA[<p>It was around 4am when I scrapped the project. AI had co-built me a FastAPI cathedral, full of libraries I didn&rsquo;t recognise and an architecture more ambitious than a 24 hour hackathon could achieve.
 The code worked, sort of. Extending it would be challenging, and integrating it with AWS would take time we didn&rsquo;t have. So I deleted everything and started again with something simple that we could build and demo quickly.</p>
 <p>This moment has been circling in my mind across this last week.</p>
@@ -1665,8 +1668,8 @@ The code worked, sort of. Extending it would be challenging, and integrating it 
 <p>It reminds me of something an old colleague once told me:</p>
 <blockquote>
 <p>building something is easy, productionising it is the hard bit</p>
-</blockquote>
-<p>In this hackathon, unfortunately, I started off by inverting their advice. I was productionising something before I&rsquo;d built anything.</p>
+
+</blockquote><p>In this hackathon, unfortunately, I started off by inverting their advice. I was productionising something before I&rsquo;d built anything.</p>
 <h2 id="the-pivot" class="group relative scroll-mt-20">
   The pivot
   <a
@@ -1918,8 +1921,8 @@ You can also run it manually across all files at any point:</p>
 <p>That&rsquo;s it. Once it&rsquo;s done, your automatic project linting works in the background. Which is perfect.</p>
 ]]></content:encoded></item><item><title>Unf*ck Your Boundaries</title><link>https://westernwilson.com/books/unfuck-your-boundaries/</link><pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/books/unfuck-your-boundaries/</guid><description> We respect these boundaries through how we care for others and by letting them have their own emotional experiences&#10;Too often we feel the emotional burden, or perceived microexpression that means a person is angry or sad. Then you immediate feel an urge to rush in and fix it.&#10;That isn’t respect. They didnt ask for help. They’re processing something you can’t see. You must let them have that experience and not feel guilty about not forcing your hand to help.&#10;</description><content:encoded><![CDATA[<blockquote>
 <p>We respect these boundaries through how we care for others and by letting them have their own emotional experiences</p>
-</blockquote>
-<p>Too often we feel the emotional burden, or perceived microexpression that means a person is angry or sad. Then you immediate feel an urge to rush in and fix it.</p>
+
+</blockquote><p>Too often we feel the emotional burden, or perceived microexpression that means a person is angry or sad. Then you immediate feel an urge to rush in and fix it.</p>
 <p>That isn&rsquo;t respect. They didnt ask for help. They&rsquo;re processing something you can&rsquo;t see. You must let them have that experience and not feel guilty about not forcing your hand to help.</p>
 <p>This book comes with a lot of hard-hitting boundary related questions that are worth diving into. Some are pretty confronting tbh. Firstly it&rsquo;s important to understand the categories, even at a surface level.</p>
 <p>The categories Faith G. Harper uses for the various boundaries we have:</p>
@@ -1939,8 +1942,8 @@ You can also run it manually across all files at any point:</p>
 <li>which kinds of boundary violations do you experience the most? Which categories do those violations belong to?</li>
 <li>which kinds of boundaries do you have the most difficulty respecting for others? Which categories do those violations belong to?</li>
 </ol>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Four main biggest reasons boundaries get walked over:</p>
 <ol>
 <li>Overall social hierarchy problems</li>
@@ -1948,8 +1951,8 @@ You can also run it manually across all files at any point:</p>
 <li>High conflict personality</li>
 <li>Perpetuation of coercive control</li>
 </ol>
-</blockquote>
-<p>Originally it was difficult to understand what the words in this sentence meant: &ldquo;perpetuation of coercive control&rdquo;. Breaking down what each part of the sentence means makes more sense. It feels like a persistent, slow burn where a person is using force to control someone. Hectic.</p>
+
+</blockquote><p>Originally it was difficult to understand what the words in this sentence meant: &ldquo;perpetuation of coercive control&rdquo;. Breaking down what each part of the sentence means makes more sense. It feels like a persistent, slow burn where a person is using force to control someone. Hectic.</p>
 <p>The book explains an ideal cultural norm where &ldquo;yes means yes&rdquo; and not having the opposite where we are forced to look &ldquo;no means no&rdquo;. She describes the the flip of what we currently have. This is good.</p>
 <p>The book says that all large political movements started with a boundary being crossed and someone standing up for their right to protect said boundary. So, in essence, boundaries are eventually political by nature. They&rsquo;re definitely shaped by politics and what is acceptable by both our culture and our laws.</p>
 <p>Schools aren&rsquo;t always equipped to set kids up for healthy communication and boundaries, though they try. Sometimes it feels like they&rsquo;re set up for compliance and adhering to the status quo. I remember a time as a young kid where answering questions was fun, and more people put up their hands. Eventually less and less hands were keen to go up. It felt like you were shamed for answering questions wrong, and so the social rejection / embarrassment trained you to ask less questions. Since then, I consistently try to ask one useful question in meetings/events that I&rsquo;m a part of. Something that&rsquo;s taken time to unlearn. Heck, I still get nervous at the thought of putting my hand up to ask a question.</p>
@@ -1969,19 +1972,19 @@ You can also run it manually across all files at any point:</p>
 <blockquote>
 <p>The minute we start paying attention to our own bullshit is the minute it starts to change.
 On noticing your own state and not externalising your problems on the world.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Best way to respond to High Conflict Individuals, is to first ask if you even need to respond? What are the consequences of not responding, what about if you respond?</p>
-</blockquote>
-<p>The final bits of the book for me remind me that effective communication is possible. It shows a fair few examples and says everyone has a responsibility to help make the world a better place. Decent read. I think if I was more strict on the questions and spending time on them I might have got more out of this book.
+
+</blockquote><p>The final bits of the book for me remind me that effective communication is possible. It shows a fair few examples and says everyone has a responsibility to help make the world a better place. Decent read. I think if I was more strict on the questions and spending time on them I might have got more out of this book.
 The questions are worth picking up and going through at various stages of your life.</p>
 ]]></content:encoded></item><item><title>The Great Mental Models</title><link>https://westernwilson.com/books/the-great-mental-models/</link><pubDate>Sat, 21 Mar 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/books/the-great-mental-models/</guid><description>This book starts off explaining why mental models are required and gives many examples of situations show its importance. A lot of books do this, it’s like they try to entice you into reading the book. But I’d already decided to read it, so its hard to get through the start of the book.&#10;This book leans on Charlie Munger’s philosophy. Early on he shares a Munger quote:&#10;I believe in the discipline of mastering the best of what other people have figured out When mental models are not applied then you probably have failed understanding of a given situation.&#10;</description><content:encoded><![CDATA[<p>This book starts off explaining why mental models are required and gives many examples of situations show its importance. A lot of books do this, it&rsquo;s like they try to entice you into reading the book. But I&rsquo;d already decided to read it, so its hard to get through the start of the book.</p>
 <p>This book leans on Charlie Munger&rsquo;s philosophy. Early on he shares a Munger quote:</p>
 <blockquote>
 <p>I believe in the discipline of mastering the best of what other people have figured out
 When mental models are not applied then you probably have failed understanding of a given situation.</p>
-</blockquote>
-<p>One example is the context of an elephant and a blind person who has never experienced an elephant. They might mistake an elephant ear to be a fan, the trunk tusks might be mistaken as a spear, or the trunk as a snake.</p>
+
+</blockquote><p>One example is the context of an elephant and a blind person who has never experienced an elephant. They might mistake an elephant ear to be a fan, the trunk tusks might be mistaken as a spear, or the trunk as a snake.</p>
 <p>The main chunk of the book explains general thinking concepts that are akin to common sense. For example:</p>
 <ol>
 <li>Map is not the territory</li>
@@ -2009,20 +2012,20 @@ Hanlons razor was equally facinating; it&rsquo;s not malice, it&rsquo;s probably
 </h2>
 <blockquote>
 <p>The skill for finding the right solutions for the right problems is one form of wisdom</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Our failures to update from interacting with reality spring primarily from three things: not having the right perspective or vantage point, ego-induced denial, and distance from the consequences of our decisions.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>Admitting that we&rsquo;re wrong is tough. It&rsquo;s easier to fool ourselves that we&rsquo;re right at a high level than at the micro level, because at the micro level we see and feel the immediate consequences.</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>There is an old adage that encapsulates this: &ldquo;To the man with only a hammer, everything starts looking like a nail.&rdquo;</p>
-</blockquote>
-<blockquote>
+
+</blockquote><blockquote>
 <p>In order to use a map or model as accurately as possible, we should take three important considerations into account: Reality is the ultimate update. Consider the cartographer. Maps can influence territories.</p>
-</blockquote>
-]]></content:encoded></item><item><title>C4 models for software system diagrams</title><link>https://westernwilson.com/reflections/c4models/</link><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/c4models/</guid><description>In 2022, a colleague introduced me to the C4 Model framework for architecture diagrams. At the time, I’d seen nothing like it. I’d often been in whiteboard sessions, struggling to make sense of all the boxes and lines people drew. Diagrams were drawn completely different depending on the person holding the marker. This colleague was a star communicator and an inspiring solutions architect. Their ability to convey complex ideas clearly was a huge influence in me picking up the framework and running with it for my own diagrams.&#10;</description><content:encoded><![CDATA[<p>In 2022, a colleague introduced me to the C4 Model framework for architecture diagrams. At the time, I&rsquo;d seen nothing like it. I&rsquo;d often been in whiteboard sessions, struggling to make sense of all the boxes and lines people drew. Diagrams were drawn completely different depending on the person holding the marker.
+
+</blockquote>]]></content:encoded></item><item><title>C4 models for software system diagrams</title><link>https://westernwilson.com/reflections/c4models/</link><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/c4models/</guid><description>In 2022, a colleague introduced me to the C4 Model framework for architecture diagrams. At the time, I’d seen nothing like it. I’d often been in whiteboard sessions, struggling to make sense of all the boxes and lines people drew. Diagrams were drawn completely different depending on the person holding the marker. This colleague was a star communicator and an inspiring solutions architect. Their ability to convey complex ideas clearly was a huge influence in me picking up the framework and running with it for my own diagrams.&#10;</description><content:encoded><![CDATA[<p>In 2022, a colleague introduced me to the C4 Model framework for architecture diagrams. At the time, I&rsquo;d seen nothing like it. I&rsquo;d often been in whiteboard sessions, struggling to make sense of all the boxes and lines people drew. Diagrams were drawn completely different depending on the person holding the marker.
 This colleague was a star communicator and an inspiring solutions architect. Their ability to convey complex ideas clearly was a huge influence in me picking up the framework and running with it for my own diagrams.</p>
 <h2 id="what-is-the-c4-model" class="group relative scroll-mt-20">
   What is the C4 Model?
@@ -2043,8 +2046,8 @@ This colleague was a star communicator and an inspiring solutions architect. The
 <p>The official definition explains it best:</p>
 <blockquote>
 <p>A software system is made up of one or more containers (applications and data stores), each of which contains one or more components, which in turn are implemented by one or more code elements (classes, interfaces, objects, functions, etc). And people (actors, roles, personas, named individuals, etc) use the software systems that we build.</p>
-</blockquote>
-<p>Visit the official website, <a href="https://c4model.com/">c4model.com</a>, to read more about this framework.</p>
+
+</blockquote><p>Visit the official website, <a href="https://c4model.com/">c4model.com</a>, to read more about this framework.</p>
 <h2 id="the-map-is-not-the-territory" class="group relative scroll-mt-20">
   The map is not the territory
   <a

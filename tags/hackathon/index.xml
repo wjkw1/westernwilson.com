@@ -32,8 +32,8 @@ The code worked, sort of. Extending it would be challenging, and integrating it 
 <p>It reminds me of something an old colleague once told me:</p>
 <blockquote>
 <p>building something is easy, productionising it is the hard bit</p>
-</blockquote>
-<p>In this hackathon, unfortunately, I started off by inverting their advice. I was productionising something before I&rsquo;d built anything.</p>
+
+</blockquote><p>In this hackathon, unfortunately, I started off by inverting their advice. I was productionising something before I&rsquo;d built anything.</p>
 <h2 id="the-pivot" class="group relative scroll-mt-20">
   The pivot
   <a

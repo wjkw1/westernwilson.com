@@ -611,7 +611,10 @@
 <li>Put canary tokens anywhere that could tell you you&rsquo;ve been compromised.</li>
 </ul>
 <p>Further reading he mentioned: EchoLeak (Microsoft), AWS Strands, MCP Poison (Cursor), the Deadbugz campaign (August 2026), and <em>Crash test dummy</em>, the blog where he first worked through this talk.</p>
-]]></content:encoded></item><item><title>Containerising my coding agent</title><link>https://westernwilson.com/reflections/containerising-my-coding-agent/</link><pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/containerising-my-coding-agent/</guid><description>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There’s a Hacker News thread from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it rm -rf their home directory 😅. So let’s aim to at least avoid that.&#10;Thankfully, I found Dev Containers, which turned into its own rabbit hole but lets us lock down Claude without having to maintain our own docker image.&#10;</description><content:encoded><![CDATA[<p>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There&rsquo;s a <a href="https://news.ycombinator.com/item?id=46268222">Hacker News thread</a> from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it <code>rm -rf</code> their home directory 😅. So let&rsquo;s aim to at least avoid that.</p>
+]]></content:encoded></item><item><title>Containerising my coding agent</title><link>https://westernwilson.com/reflections/containerising-my-coding-agent/</link><pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate><guid>https://westernwilson.com/reflections/containerising-my-coding-agent/</guid><description> Update, December 2026&#10;I’ve since tried Docker Sandboxes, which sandboxes Claude Code with much less to maintain and mitigates some of the firewall gaps below. See Trying Claude Code in Docker sandboxes.&#10;I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There’s a Hacker News thread from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it rm -rf their home directory 😅. So let’s aim to at least avoid that.&#10;</description><content:encoded><![CDATA[<div class="callout callout-note" role="note">
+<p class="callout-title">Update, December 2026</p>
+<p>I&rsquo;ve since tried Docker Sandboxes, which sandboxes Claude Code with much less to maintain and mitigates some of the <a href="https://westernwilson.com/reflections/containerising-my-coding-agent/#gap-in-the-firewall">firewall gaps</a> below. See <a href="https://westernwilson.com/reflections/claude-code-in-docker-sandboxes/">Trying Claude Code in Docker sandboxes</a>.</p>
+</div><p>I containerised Claude Code this week because I wanted to let it run with fewer guardrails and not hand it unlimited access the rest of my machine. There&rsquo;s a <a href="https://news.ycombinator.com/item?id=46268222">Hacker News thread</a> from 6 months ago about someone running Claude in yolo mode who asked it to clean something up and watched it <code>rm -rf</code> their home directory 😅. So let&rsquo;s aim to at least avoid that.</p>
 <p>Thankfully, I found <a href="https://containers.dev">Dev Containers</a>, which turned into its own rabbit hole but lets us lock down Claude without having to maintain our own docker image.</p>
 <p>This reflection post talks through the containerised setup and some issues I faced while setting it up. If you just want the solution, then the implementation is in the <a href="https://github.com/wjkw1/westernwilson.com/tree/main/.devcontainer">.devcontainer/</a> directory of this website&rsquo;s source code.</p>
 <h2 id="feature-or-docker-image" class="group relative scroll-mt-20">
@@ -926,8 +929,8 @@ The code worked, sort of. Extending it would be challenging, and integrating it 
 <p>It reminds me of something an old colleague once told me:</p>
 <blockquote>
 <p>building something is easy, productionising it is the hard bit</p>
-</blockquote>
-<p>In this hackathon, unfortunately, I started off by inverting their advice. I was productionising something before I&rsquo;d built anything.</p>
+
+</blockquote><p>In this hackathon, unfortunately, I started off by inverting their advice. I was productionising something before I&rsquo;d built anything.</p>
 <h2 id="the-pivot" class="group relative scroll-mt-20">
   The pivot
   <a
@@ -1178,8 +1181,8 @@ This colleague was a star communicator and an inspiring solutions architect. The
 <p>The official definition explains it best:</p>
 <blockquote>
 <p>A software system is made up of one or more containers (applications and data stores), each of which contains one or more components, which in turn are implemented by one or more code elements (classes, interfaces, objects, functions, etc). And people (actors, roles, personas, named individuals, etc) use the software systems that we build.</p>
-</blockquote>
-<p>Visit the official website, <a href="https://c4model.com/">c4model.com</a>, to read more about this framework.</p>
+
+</blockquote><p>Visit the official website, <a href="https://c4model.com/">c4model.com</a>, to read more about this framework.</p>
 <h2 id="the-map-is-not-the-territory" class="group relative scroll-mt-20">
   The map is not the territory
   <a
