@@ -728,3 +728,31 @@ html[data-theme="dark"]  { color-scheme: dark; }
 .prose :where(code):not(:where(pre *))::after {
   content: none;
 }
+
+/* Callouts: GitHub-style alerts (> [!NOTE]) from render-blockquote.html.
+   A div, not a blockquote, so typography's quote marks and italics stay off. */
+.prose .callout {
+  margin-block: 1.75em;
+  padding: 0.875rem 1.125rem;
+  border-left: 3px solid var(--c-accent);
+  border-radius: 0 0.5rem 0.5rem 0;
+  background-color: var(--c-bg-alt);
+}
+
+.prose .callout > :first-child { margin-top: 0; }
+.prose .callout > :last-child { margin-bottom: 0; }
+.prose .callout .callout-title + * { margin-top: 0; }
+
+.prose .callout .callout-title {
+  margin-bottom: 0.25em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+}
+
+/* Inline code already sits on bg-alt; lift it onto the page colour. */
+.prose .callout :where(code):not(:where(pre *)) {
+  background-color: var(--c-bg);
+}
