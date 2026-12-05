@@ -1,0 +1,16 @@
+{{- /* GitHub-style alerts in plain Markdown:
+       > [!NOTE] Optional title
+       > Body text.
+     Any type works ([!NOTE], [!TIP], [!WARNING], ...); the title defaults to
+     the type. Plain blockquotes render as usual. */ -}}
+{{- if eq .Type "alert" -}}
+{{- $type := .AlertType | lower -}}
+<div class="callout callout-{{ $type }}" role="note">
+<p class="callout-title">{{ .AlertTitle | default (title $type) }}</p>
+{{ .Text }}
+</div>
+{{- else -}}
+<blockquote>
+{{ .Text }}
+</blockquote>
+{{- end -}}
