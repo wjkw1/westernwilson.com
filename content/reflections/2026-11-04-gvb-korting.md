@@ -6,6 +6,9 @@ slug: "gvb-korting"
 tags: ["travel"]
 ---
 
+> [!NOTE] Update, December 2026
+> GVB now has an official calculator that suggests the right subscription for how you travel: [GVB abonnement advies](https://gvb.nl/abonnement-advies). My calculator [below](#is-it-worth-it) still compares the GVB Korting tiers.
+
 Public transport is super accessible in Amsterdam. Since moving here I've been using it a lot: trams into town, the metro to the office, buses for everything in between. It all adds up though, so I was hoping there was some sort of subscription or concession card that could make it slightly cheaper for me overall.
 
 And I found something!! [GVB Korting](https://www.gvb.nl/gvbkorting)
